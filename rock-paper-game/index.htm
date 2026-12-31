@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors ✦ classic</title>
+  <!-- no external frameworks — pure CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <header class="game-header">
+      <h1>rock · paper · scissors</h1>
+      <p class="subhead">choose your move</p>
+    </header>
+
+    <!-- score board -->
+    <div class="score-panel">
+      <div class="score-card player-score">
+        <span class="score-label">you</span>
+        <span id="playerScoreDisplay" class="score-value">0</span>
+      </div>
+      <div class="score-card computer-score">
+        <span class="score-label">computer</span>
+        <span id="computerScoreDisplay" class="score-value">0</span>
+      </div>
+    </div>
+
+    <!-- battle arena: shows current moves -->
+    <div class="arena">
+      <div class="arena-choice player-choice">
+        <span class="choice-label">your pick</span>
+        <span id="playerChoiceIcon" class="choice-icon">❔</span>
+      </div>
+      <div class="versus">—</div>
+      <div class="arena-choice computer-choice">
+        <span class="choice-label">computer</span>
+        <span id="computerChoiceIcon" class="choice-icon">❔</span>
+      </div>
+    </div>
+
+    <!-- result message -->
+    <div id="resultMessage" class="result-message">make your move</div>
+
+    <!-- buttons: rock, paper, scissors + reset -->
+    <div class="controls">
+      <button id="rockBtn" class="move-btn" data-move="rock">✊ rock</button>
+      <button id="paperBtn" class="move-btn" data-move="paper">✋ paper</button>
+      <button id="scissorsBtn" class="move-btn" data-move="scissors">✌️ scissors</button>
+    </div>
+
+    <div class="reset-area">
+      <button id="resetBtn" class="reset-btn">⟲ reset scores</button>
+    </div>
+
+    <footer class="game-footer">
+      <span>scores saved automatically</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
